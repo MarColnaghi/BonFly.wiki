@@ -5,7 +5,7 @@ This Document will serve as a wiki for BonFly for the MoitaLab
 ## YAML files:
 
 In your .yaml files you will be able to specify the structure of your experiment.
-[Here](.../src/Schemas/demo.yml) you can download the standard 20 looms protocol used by the lab.
+[Here](https://github.com/MarColnaghi/BonFly/blob/main/src/Schemas/demo.yml) you can download the standard 20 looms protocol used by the lab.
 
 ## Stimuli:
 ### Visual Stimuli:
