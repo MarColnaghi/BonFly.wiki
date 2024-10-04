@@ -19,6 +19,3 @@ Soon there will be a Wiki page with the in-built protocols.
 - Ramped Stimulation
 
 ## Properties of the Stimuli
-
-
-fd
